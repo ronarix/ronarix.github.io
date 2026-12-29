@@ -38,7 +38,7 @@ figcaption{margin-top:10px;max-width:48ch}
 .start{position:relative;background:var(--deckel);min-height:min(100svh,900px);padding:96px var(--rand) 56px;display:flex;flex-direction:column;justify-content:space-between;gap:48px}
 .ich{font-size:clamp(20px,1.9vw,27px);line-height:1.32;max-width:27ch}
 .titel p{font-size:clamp(20px,1.9vw,27px);line-height:1.32;max-width:30ch;margin-top:.9em}
-.geraet{position:absolute;z-index:2;right:max(2vw,calc(var(--rand) - 40px));bottom:-90px;width:min(50vw,820px);filter:drop-shadow(0 14px 12px rgb(60 30 0/.28))}
+.geraet{position:absolute;z-index:2;right:max(2vw,calc(var(--rand) - 40px));bottom:-90px;width:min(50vw,820px,96svh);filter:drop-shadow(0 14px 12px rgb(60 30 0/.28))}
 .weiss{padding:clamp(56px,7vw,112px) var(--rand)}
 .nach-start{padding-top:clamp(130px,12vw,190px)}
 .zwei{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,104px);align-items:center;max-width:1500px;margin-inline:auto}
