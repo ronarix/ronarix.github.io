@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eron Tullari, Portfolio</title>
+<meta name="description" content="Portfolio von Eron Tullari: Smart Wire Assistant (Prüfgerät für Kabelbäume), Hexapod Ronaxi, Hydroponic Tower und Laufroboter Sesame.">
+<meta property="og:title" content="Eron Tullari, Portfolio">
+<meta property="og:description" content="Electronics, robotics, 3D printing">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ronarix.github.io/">
+<meta property="og:image" content="https://ronarix.github.io/medien/vorschau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ronarix.github.io/">
+<meta name="theme-color" content="#f7a11b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="schrift/special-gothic-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header class="oben">
+  <h1>Eron Tullari</h1>
+  <nav aria-label="Projekte">
+    <a href="#swa">SWA</a>
+    <a href="#ronaxi">Ronaxi</a>
+    <a href="#turm">Hydroponic Tower</a>
+    <a href="#sesame">Sesame</a>
+    <a href="#kontakt">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ================= SWA ================= -->
+<section id="swa" class="start">
+  <p class="ich" data-t="ich">Electronics, robotics, 3D&nbsp;printing.</p>
+  <div class="titel">
+    <h2>Smart<br>Wire<br>Assistant</h2>
+    <p data-t="swa">Ein Prüfgerät für Kabelbäume. Die Prüfspitze ist der eigene Finger.</p>
+  </div>
+  <img class="geraet" src="medien/swa.webp" fetchpriority="high" width="1400" height="1435" alt="Der Smart Wire Assistant: schwarzes Gehäuse mit Bildschirm, orangefarbenem Deckel und weißem Tragegriff">
+</section>
+
+<section class="weiss nach-start">
+  <div class="zwei">
+    <div class="text">
+      <p class="gross" data-t="swa-warum">In der Fertigung kamen Flugzeugöfen vom Test zurück, weil Kabel falsch gesteckt waren. Alles wieder raus, umstecken, rein: ein paar Stunden Arbeit.</p>
+      <p class="gross" data-t="swa-was">Mit dem SWA prüft man vorher. Auch wenn am anderen Ende noch gar kein Stecker dran ist.</p>
+    </div>
+    <figure>
+      <img src="medien/finger.webp" width="1400" height="1195" loading="lazy" alt="Eine Hand mit blauem ESD-Band tippt ein Kabelende an, dahinter zeigt der SWA das passende Kabel an">
+    </figure>
+  </div>
+</section>
+
+<section class="weiss probe-teil">
+  <div class="probe" id="probe">
+    <h3>Tipp die Kabel an</h3>
+    <div class="strang" id="strang"></div>
+    <div class="schirm" id="schirm">
+      <span class="schirm-oben">laut Plan</span>
+      <strong id="soll">?</strong>
+      <span id="pin">Finger ans Kabel</span>
+      <span class="volt"><i id="balken"></i><b id="volt">5,0 V</b></span>
+    </div>
+    <p class="urteil" id="urteil">Stimmt der Aufdruck auf dem Kabel mit dem Plan überein?</p>
+  </div>
+  <p class="klein probe-text" data-t="swa-prinzip">Man trägt ein ESD-Band. Über den Finger bricht die Spannung von 5 V auf rund 0,45 V ein, daran erkennt das Gerät den Pin.</p>
+</section>
+
+<section class="weiss innen">
+  <figure class="hoch">
+    <img src="medien/loetseite.webp" width="756" height="1250" loading="lazy" alt="Lötseite der Messplatine mit langen, von Hand gezogenen Leiterbahnen">
+    <figcaption data-t="swa-loeten">60 Kanäle, handgelötet.</figcaption>
+  </figure>
+  <figure class="breit">
+    <img src="medien/innenleben.webp" width="1300" height="1381" loading="lazy" alt="Offenes Gehäuse mit Arduino, Messplatinen und gebündelten Kabeln">
+    <figcaption data-t="swa-innen">Gehäuse: eigenes Design, 3D-gedruckt.</figcaption>
+  </figure>
+</section>
+
+<section class="preis">
+  <img src="medien/portraet.webp" width="1200" height="1570" loading="lazy" alt="Eron Tullari mit dem Smart Wire Assistant vor einer Flugzeugküche">
+  <div>
+    <h3>Idea of the Month</h3>
+    <p class="gross" data-t="preis-wo">Safran Cabin, Juli 2026</p>
+    <p class="gross" data-t="preis">Gebaut in drei Monaten Freizeit. Hat schon echte Fehler gefunden.</p>
+    <dl class="daten" data-d="swa">
+      <div><dt>Status</dt><dd>Prototyp</dd></div>
+      <div><dt>Channels</dt><dd>60</dd></div>
+      <div><dt>Input</dt><dd>10 MΩ Pull-up, 10 nF</dd></div>
+      <div><dt>Test current</dt><dd>max. 0,5 µA</dd></div>
+      <div><dt>Hardware</dt><dd>Arduino Mega, Raspberry Pi</dd></div>
+      <div><dt>Software</dt><dd>Built with Claude Code</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= RONAXI ================= -->
+<section id="ronaxi" class="rot">
+  <div class="titel">
+    <h2>Ronaxi</h2>
+    <p data-t="ronaxi">Hexapod mit 18 Servos. Läuft, balanciert, folgt.</p>
+  </div>
+  <figure class="film">
+    <video src="medien/ronaxi-folgt.mp4" poster="medien/ronaxi-standbild.jpg" width="720" height="600" muted loop playsinline preload="metadata" aria-label="Ronaxi läuft über den Zimmerboden und folgt der Person mit der Kamera"></video>
+    <button type="button" class="halt">Pause</button>
+  </figure>
+</section>
+
+<section class="auslauf">
+  <canvas id="auslauf" role="img" aria-label="Gezeichneter Ronaxi von oben. Er läuft dem Mauszeiger oder Finger hinterher, immer mit drei Beinen am Boden."></canvas>
+  <div class="auslauf-text">
+    <h3>Follow mode</h3>
+    <p><span class="maus">Move your mouse</span><span class="tipp">Tap anywhere</span></p>
+  </div>
+</section>
+
+<section class="weiss">
+  <figure class="platine">
+    <svg viewBox="0 0 1660 1010" role="img" aria-label="Ronaxis Platine: in der Mitte der ESP32, links und rechts je ein Servotreiber für neun Servos, dazu Anschlüsse für Augen, Gyro, 5 Volt und LED-Ring">
+      <image href="medien/platine.webp" x="330" y="120" width="1027" height="763"/>
+      <g class="zeiger">
+        <path d="M378 225L230 190"/><path d="M378 362L230 400"/>
+        <path d="M606 152L560 62"/><path d="M850 152L900 62"/>
+        <path d="M1105 330L1390 300"/><path d="M895 640L895 930"/><path d="M500 690L420 930"/>
+        <circle cx="378" cy="225" r="9"/><circle cx="378" cy="362" r="9"/><circle cx="606" cy="152" r="9"/><circle cx="850" cy="152" r="9"/><circle cx="1105" cy="330" r="9"/><circle cx="895" cy="640" r="9"/><circle cx="500" cy="690" r="9"/>
+      </g>
+      <g class="marke">
+        <text x="218" y="200" text-anchor="end">Eyes</text>
+        <text x="218" y="412" text-anchor="end">Gyro</text>
+        <text x="548" y="50" text-anchor="end">5 V</text>
+        <text x="912" y="50">LED ring</text>
+        <text x="1402" y="298">Servo driver,</text><text x="1402" y="336">9 servos</text>
+        <text x="895" y="972" text-anchor="middle">ESP32</text>
+        <text x="420" y="972" text-anchor="middle">Servo driver, 9 servos</text>
+      </g>
+    </svg>
+    <img src="medien/platine.webp" width="1027" height="763" loading="lazy" alt="Ronaxis Platine von oben">
+  </figure>
+  <div class="zwei">
+    <dl class="daten" data-d="ronaxi">
+      <div><dt>Servos</dt><dd>18 × MG92B</dd></div>
+      <div><dt>Controller</dt><dd>ESP32, 2 × PCA9685</dd></div>
+      <div><dt>Board</dt><dd>Lochraster, handverdrahtet</dd></div>
+      <div><dt>Gait</dt><dd>Tripod</dd></div>
+      <div><dt>Balance</dt><dd>Gyro, Regelung alle 10 ms</dd></div>
+      <div><dt>Follow</dt><dd>WLAN-Kamera, Personenerkennung auf dem Laptop</dd></div>
+      <div><dt>Tricks</dt><dd>16</dd></div>
+      <div><dt>Updates</dt><dd>Over the air</dd></div>
+      <div><dt>Own parts</dt><dd>Oberdeck, LED-Ring, Kameragehäuse</dd></div>
+      <div><dt>Base</dt><dd>Open-source hexapod</dd></div>
+      <div><dt>Software</dt><dd>Built with Claude Code</dd></div>
+    </dl>
+    <div class="paar">
+      <img src="medien/im-roboter.webp" width="1500" height="1125" loading="lazy" alt="Die fertige Platine eingebaut im roten Körper des Roboters">
+      <img src="medien/verdrahtung.webp" width="1500" height="1125" loading="lazy" alt="Unterseite der Platine mit vielen grauen, blauen und orangen Drähten während des Lötens">
+    </div>
+  </div>
+</section>
+
+<!-- ================= TURM ================= -->
+<section id="turm" class="gruen">
+  <img class="turm" src="medien/turm.webp" width="1000" height="2207" loading="lazy" alt="Turm mit grünem und rotem Salat auf einer dunkelgrauen Wassertonne">
+  <div>
+    <h2>Hydroponic<br>Tower</h2>
+    <p class="gross" data-t="turm">Salat ohne Erde, mit eigener Pumpensteuerung.</p>
+    <dl class="daten" data-d="turm">
+      <div><dt>Controller</dt><dd>ESP-01S mit Relais</dd></div>
+      <div><dt>Cycle</dt><dd>15 min an, 45 min aus</dd></div>
+      <div><dt>Control</dt><dd>Im Browser, über eigenes WLAN</dd></div>
+      <div><dt>Stats</dt><dd>Laufzeit und Schaltzyklen</dd></div>
+      <div><dt>Software</dt><dd>Built with Claude Code</dd></div>
+      <div><dt>Model</dt><dd><a href="https://makerworld.com/de/models/1342992-modular-hydroponics-tower-v2">Modular Hydroponics Tower V2</a> von Martin</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= SESAME ================= -->
+<section id="sesame" class="blau">
+  <img class="hand-foto" src="medien/sesame-hand.webp" width="1019" height="1084" loading="lazy" alt="Eine Hand hält Sesame, einen kleinen grauen Roboter mit vier blauen Beinen und schlafendem Gesicht">
+  <div>
+    <h2>Sesame</h2>
+    <p class="gross" data-t="sesame">Vierbeiniger Roboter mit OLED-Gesicht.</p>
+    <figure class="film">
+      <video src="medien/sesame-winkt.mp4" width="590" height="480" muted loop playsinline preload="metadata" aria-label="Sesame hebt ein Vorderbein und winkt"></video>
+      <button type="button" class="halt">Pause</button>
+    </figure>
+    <dl class="daten" data-d="sesame">
+      <div><dt>Servos</dt><dd>8</dd></div>
+      <div><dt>Controller</dt><dd>ESP32</dd></div>
+      <div><dt>Added</dt><dd>Servo-Trim im Browser, wird gespeichert</dd></div>
+      <div><dt>Base</dt><dd><a href="https://github.com/dorianborian/sesame-robot">Sesame Robot</a>, open source</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer id="kontakt">
+  <h2>Contact</h2>
+  <p class="gross"><a href="mailto:tullarieron@gmail.com">tullarieron@gmail.com</a></p>
+  <p><a href="Eron-Tullari-Portfolio.pdf">Portfolio als PDF</a></p>
+  <p class="klein"><a href="datenschutz.html">Datenschutz</a></p>
+</footer>
+
+<script src="seite.js"></script>
+<script src="probe.js"></script>
+<script src="auslauf.js"></script>
+</body>
+</html>
